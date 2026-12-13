@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">EduSafe</title>
+  <g fill="none" stroke="#1CB8E8" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M4 236 V22 H82 L128 112 L174 22 H252 V236"/>
+    <path d="M24 228 V42 H72 L128 154 L184 42 H232 V228"/>
+    <path d="M46 216 V62 H59 L120 200 H136 L197 62 H210 V216"/>
+  </g>
+</svg>
